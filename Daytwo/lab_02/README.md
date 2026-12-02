@@ -36,4 +36,4 @@ This is an educational exploratory analysis, not a medical analysis. Do not use 
 
 Create/push your required feature branch (`feature/week12-class02-distributions`) and open a pull request to `main`. Paste the PR URL here when available:
 
-`[Add your pull request link]`
+`https://github.com/ahmadtijjani1003/charlotte-week12-python/pull/2`
